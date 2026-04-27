@@ -1,48 +1,86 @@
-# Image Cipher — Web App
+<h1 align="center">🖼 Image Encryption Suite</h1>
+<h3 align="center">Secure Image Encryption Web Application with Modern Cryptographic Standards</h3>
 
-Beach-themed image encryption web app built with Flask + Python.
+<p align="center">
+A Flask-based web application for encrypting and decrypting images using industry-standard cryptographic algorithms.
+</p>
 
-## Structure
+<p align="center">
+<img src="https://img.shields.io/badge/Python-Flask-black?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cryptography-AES%20%7C%20ChaCha20-black?style=for-the-badge"/>
+</p>
 
-```
-image_cipher_app/
-├── app.py                  ← Flask server (routes)
-├── cipher.py               ← Encryption/decryption core
-├── requirements.txt
-├── templates/
-│   └── index.html          ← Beach resort UI
-└── static/
-    ├── css/
-    │   └── style.css
-    └── js/
-        └── main.js
-```
+---
 
-## Quick Start
+## ⚡ Overview
+
+This project demonstrates how modern encryption techniques can be applied to multimedia data such as images.
+
+It supports secure encryption, decryption, and key derivation using strong cryptographic primitives.
+
+---
+
+## 🔐 Supported Algorithms
+
+- AES-256-GCM (Authenticated Encryption)
+- AES-256-CBC
+- AES-256-CTR
+- ChaCha20-Poly1305
+
+---
+
+## 🚀 Features
+
+✅ Upload and encrypt images via web UI  
+✅ Decrypt images securely  
+✅ Password-based key derivation (PBKDF2)  
+✅ Random salt and IV/nonce generation  
+✅ Clean Flask-based interface  
+
+---
+
+## 🛡 Security Design
+
+- PBKDF2-HMAC-SHA256 (100k iterations)
+- Unique salt per encryption
+- Secure IV/nonce handling
+- AEAD support for integrity validation
+
+---
+
+## 🖥 Setup
 
 ```bash
-# 1. Install dependencies
 pip install -r requirements.txt
-
-# 2. Run the server
 python app.py
-
-# 3. Open in browser
-#    http://localhost:5000
 ```
 
-## Supported Ciphers
+Open:
 
-| Cipher | Type | Auth |
-|---|---|---|
-| AES-256-GCM | AEAD | ✅ |
-| AES-256-CBC | Block | ❌ |
-| AES-256-CTR | Stream | ❌ |
-| ChaCha20-Poly1305 | AEAD | ✅ |
+```bash
+http://localhost:5000
+```
 
-## Security
+---
 
-- PBKDF2-HMAC-SHA256 with 100,000 rounds
-- 32-byte random salt per file
-- Random IV/nonce per encryption
-- Compatible with the Python CLI tool (`image_cipher.py`)
+## 📂 Structure
+
+```bash
+image_cipher_app/
+├── app.py
+├── cipher.py
+├── templates/
+└── static/
+```
+
+---
+
+## 🎯 Use Cases
+
+- Secure file storage demos
+- Cryptography learning projects
+- Data protection prototypes
+
+---
+
+<p align="center"><b>Encrypt. Protect. Visual Data Security.</b></p>
